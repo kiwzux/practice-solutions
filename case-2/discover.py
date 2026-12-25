@@ -1,11 +1,11 @@
 """Восстановление процесса (Process Discovery) по журналу событий.
 
-Запуск:  python3 analyze.py        (нужен pandas; для картинок — Graphviz `dot`)
+Запуск:  python3 discover.py       (нужен pandas; для картинок — Graphviz `dot`)
 Вход:    "students (2).csv" рядом со скриптом
 Выход:   variants.csv               — таблица полных вариантов
          student_transitions.csv    — пары непосредственно следующих активностей
          run_log.txt                — все проверки и цифры, на которые ссылается отчёт
-         process_model.dot/.png/.svg — восстановленная вручную схема (BPMN-подобная)
+         schema.dot/.png/.svg       — восстановленная вручную схема (BPMN-подобная)
          dfg.dot/.png               — автоматический граф непосредственно следующих (DFG)
          alpha_net.dot/.png         — сеть Петри, полученная алгоритмом Alpha (своя реализация)
 """

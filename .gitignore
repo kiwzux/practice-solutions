@@ -5,5 +5,5 @@ venv/
 .env
 .env.*
 .DS_Store
-/students.csv
-/students (2).csv
+/case-1/students.csv
+/case-2/students (2).csv
