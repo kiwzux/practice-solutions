@@ -8,7 +8,6 @@
 | 2. Восстановление процесса закупки | [Markdown](report.md) · [PDF](case-2/report.pdf) | [Код](discover.py) · [Схема](schema.png) · [Варианты](variants.csv) · [Переходы](student_transitions.csv) · [Журнал событий](https://github.com/kiwzux/practice-task-2/blob/main/students%20%282%29.csv) |
 | 3. Продуктовые гипотезы по данным сервиса | [Markdown](case-3/report.md) · [Word](report_analitika.docx) | [Код и инструкция](case-3/README.md) · [Агрегированные результаты](case-3/results/) · [Описание данных](case-3/DATA.md) |
 
-![Схема процесса закупки, восстановленная во втором кейсе](schema.png)
 
 ## Запуск первых двух кейсов
 
